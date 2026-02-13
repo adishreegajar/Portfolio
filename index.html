@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Personal portfolio of a student showcasing projects, skills, and contact information">
+    <meta name="author" content="Your Name">
+    <title>Portfolio</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <a href="#home" class="logo">Portfolio</a>
+                <div class="nav-menu-wrapper">
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="#home" class="nav-link">About Me</a></li>
+                        <li><a href="#projects" class="nav-link">Projects</a></li>
+                        <li><a href="#about" class="nav-link">Experiences</a></li>
+                        <li><a href="Adishree_Gajar_Resume%20(2).pdf" class="nav-link" target="_blank"
+                                download>Resume</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light theme">
+                        <span class="theme-icon">🌙</span>
+                    </button>
+                    <a href="#contact" class="btn-nav-cta">Get in Touch</a>
+                </div>
+
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section home-section">
+            <canvas id="hero-stars"></canvas>
+            <canvas id="bg-dots"></canvas>
+            <div class="container hero-container">
+                <div class="home-content">
+                    <div class="hero-typing-wrapper">
+                        <h1 class="hero-title">
+                            <span id="typing-hello" class="typing-line"></span>
+                            <span id="typing-text" class="typing-line"></span>
+                        </h1>
+                        <p id="typing-subtitle" class="hero-subtitle typing-line"></p>
+                    </div>
+                    <div class="cta-wrapper">
+                        <a href="#projects" class="btn btn-hero-primary">View My Work</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text glass-card">
+                        <h3>Personal Details</h3>
+                        <p>Hey there! I'm Adishree Gajar, currently pursuing B.Tech in Electrical and Computer
+                            Engineering from Dr. Vishwanath Karad MIT WPU, Pune '27. With a strong curiosity for
+                            technology and innovation, I’m constantly exploring ways to apply my knowledge beyond the
+                            classroom. I enjoy building impactful digital experiences and continuously improving my
+                            technical skills.</p>
+                        <p>I like exploring areas like software development, modern web technologies and working on
+                            different projects. Outside of academics and tech, I’m a passionate piano player and enjoy
+                            staying active through sports and reading.</p>
+
+                        <h3 class="objectives-title">Career Objectives</h3>
+                        <ul class="objectives-list">
+                            <li>Master full-stack web development technologies</li>
+                            <li>Contribute to impactful open-source projects</li>
+                            <li>Build innovative solutions that improve user experiences</li>
+                            <li>Collaborate with talented developers and designers</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section education-section">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2023 – Present</span>
+                            <h3 class="timeline-title">B.Tech in Electrical & Computer Engineering</h3>
+                            <h4 class="timeline-org">Dr. Vishwanath Karad MIT WPU, Pune</h4>
+
+                            <p class="timeline-description">Focused on software development, data structures, web
+                                technologies, and modern application design.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2022- 2023</span>
+                            <h3 class="timeline-title">CBSE Class XII</h3>
+                            <h4 class="timeline-org">The Orbis School, Keshavnagar, Pune</h4>
+                            <p class="timeline-score">Percentage: 84.7%</p>
+                            <p class="timeline-description">Pune, Maharashtra, India</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack Section -->
+        <section id="tech-stack" class="section tech-section">
+            <div class="container">
+                <h2 class="section-heading">Technologies I Work With</h2>
+                <div class="tech-grid">
+                    <div class="tech-item" title="HTML5">
+                        <img src="assets/icons/html5.svg" alt="HTML5">
+                    </div>
+                    <div class="tech-item" title="CSS3">
+                        <img src="assets/icons/css3.svg" alt="CSS3">
+                    </div>
+                    <div class="tech-item" title="JavaScript">
+                        <img src="assets/icons/javascript.svg" alt="JavaScript">
+                    </div>
+                    <div class="tech-item" title="React">
+                        <img src="assets/icons/react.svg" alt="React">
+                    </div>
+                    <div class="tech-item" title="Tailwind CSS">
+                        <img src="assets/icons/tailwindcss.svg" alt="Tailwind CSS">
+                    </div>
+                    <div class="tech-item" title="Node.js">
+                        <img src="assets/icons/nodejs.svg" alt="Node.js">
+                    </div>
+                    <div class="tech-item" title="MongoDB">
+                        <img src="assets/icons/mongodb.svg" alt="MongoDB">
+                    </div>
+                    <div class="tech-item" title="MySQL">
+                        <img src="assets/icons/mysql.svg" alt="MySQL">
+                    </div>
+                    <div class="tech-item" title="Git">
+                        <img src="assets/icons/git.svg" alt="Git">
+                    </div>
+                    <div class="tech-item" title="GitHub">
+                        <img src="assets/icons/github.svg" alt="GitHub">
+                    </div>
+                    <div class="tech-item" title="Canva">
+                        <img src="assets/icons/canva-icon.svg" alt="Canva">
+                    </div>
+                    <div class="tech-item" title="Java">
+                        <img src="assets/icons/java.svg" alt="Java">
+                    </div>
+                    <div class="tech-item" title="Python">
+                        <img src="assets/icons/python.svg" alt="Python">
+                    </div>
+                    <div class="tech-item" title="Postman">
+                        <img src="assets/icons/postman.svg" alt="Postman">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="assets/icons/bookmystay.png" alt="BookMyStay Project Screenshot">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">BookMyStay</h3>
+                            <p class="project-description">BookMyStay is a modern hotel booking web application that
+                                allows
+                                users to search destinations, select check-in and check-out dates, and explore available
+                                rooms seamlessly. The platform offers a clean user interface, responsive design, and an
+                                intuitive booking experience optimized for both desktop and mobile users.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">MongoDB</span>
+                                <span class="tag">Node.js</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/adishreegajar/BookMyStay" class="project-link"
+                                    target="_blank" rel="noopener">
+                                    <span>GitHub</span>
+                                    <span class="arrow">→</span>
+                                </a>
+                                <a href="https://book-my-stay-ruddy.vercel.app/" class="project-link" target="_blank"
+                                    rel="noopener">
+                                    <span>Live Demo</span>
+                                    <span class="arrow">→</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card glass-card">
+                        <div class="project-image">
+                            <div class="placeholder-image project-2"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">EventHub</h3>
+                            <p class="project-description">EventHub is a dynamic event management web application
+                                designed to
+                                streamline event discovery and organization. Users can explore upcoming events, register
+                                seamlessly, and manage event details through an intuitive interface. The platform
+                                features responsive design, interactive UI components, and efficient backend data
+                                handling for storing and retrieving event information.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">MongoDB</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" target="_blank" rel="noopener">
+                                    <span>GitHub</span>
+                                    <span class="arrow">→</span>
+                                </a>
+                                <a href="#" class="project-link" target="_blank" rel="noopener">
+                                    <span>Live Demo</span>
+                                    <span class="arrow">→</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-content">
+                    <div class="contact-info glass-card">
+                        <h3>Let's Connect</h3>
+                        <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of
+                            your vision. Feel free to reach out!</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <span class="contact-icon">📧</span>
+                                <span>adishree.gajar@gmail.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📱</span>
+                                <span>+91 9730418148</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📍</span>
+                                <span>Pune, Maharashtra</span>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://github.com" class="social-link" target="_blank" rel="noopener"
+                                aria-label="GitHub">
+                                <span>GitHub</span>
+                            </a>
+                            <a href="https://linkedin.com" class="social-link" target="_blank" rel="noopener"
+                                aria-label="LinkedIn">
+                                <span>LinkedIn</span>
+                            </a>
+
+                        </div>
+                    </div>
+
+                    <form class="contact-form glass-card" id="contactForm" novalidate>
+                        <h3>Send a Message</h3>
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Your message..."
+                                required></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <span>Send Message</span>
+                        </button>
+
+                        <div class="success-message" id="successMessage">
+                            <span class="success-icon">✓</span>
+                            <span>Message sent successfully! I'll get back to you soon.</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Adishree Gajar. Crafted with passion and code.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Sidebar -->
+    <aside class="floating-sidebar">
+        <a href="#contact" class="sidebar-item" title="Contact Me">
+            <img src="assets/icons/mail.svg" alt="Email">
+        </a>
+        <a href="#tech-stack" class="sidebar-item" title="Technologies">
+            <img src="assets/icons/apps.svg" alt="Tech">
+        </a>
+        <a href="#contact" class="sidebar-item" title="Connect">
+            <img src="assets/icons/location.svg" alt="Location">
+        </a>
+    </aside>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
