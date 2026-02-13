@@ -1,13 +1,9 @@
-# Personal Developer Portfolio
-
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+# Personal Portfolio
 
 A modern, responsive, and high-performance personal portfolio website designed to showcase projects, skills, and academic achievements. This portfolio features a cinematic design with theme-specific background animations and a professional vertical timeline.
 
 ## 🚀 Live Demo
-[View Live Portfolio](https://your-github-username.github.io/Portfolio/) *(Replace with your actual link)*
+[View Live Portfolio](https://portfolio-website-tan-seven-54.vercel.app/)
 
 ---
 
